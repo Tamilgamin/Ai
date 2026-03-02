@@ -1,0 +1,5 @@
+{
+  "name": "Incubator Monitor",
+  "description": "Real-time chicken incubator temperature monitor with MQTT integration and alarm system.",
+  "requestFramePermissions": ["notifications"]
+}
